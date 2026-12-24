@@ -1,0 +1,252 @@
+{
+  "status": "ok",
+  "kicad_version": "10.0.9",
+  "input_board": "C:/Users/ague_/Desktop/programacion/Advent/Advent_day10/Kicad/Advent_day10.kicad_pcb",
+  "steps": [
+    {
+      "name": "gerbers",
+      "ok": true,
+      "files": [
+        "Advent_day10-B_Cu.gbl",
+        "Advent_day10-B_Mask.gbs",
+        "Advent_day10-B_Paste.gbp",
+        "Advent_day10-B_Silkscreen.gbo",
+        "Advent_day10-Edge_Cuts.gm1",
+        "Advent_day10-F_Cu.gtl",
+        "Advent_day10-F_Mask.gts",
+        "Advent_day10-F_Paste.gtp",
+        "Advent_day10-F_Silkscreen.gto",
+        "Advent_day10-NPTH-drl_map.gbr",
+        "Advent_day10-NPTH.drl",
+        "Advent_day10-PTH-drl_map.gbr",
+        "Advent_day10-PTH.drl"
+      ]
+    },
+    {
+      "name": "compose_top",
+      "ok": true,
+      "image": "C:\\Users\\ague_\\Downloads\\329016420756495d658c333da721c3a9.jpg",
+      "placement_mm": {
+        "image": "C:\\Users\\ague_\\Downloads\\329016420756495d658c333da721c3a9.jpg",
+        "cx": 31.55936644597459,
+        "cy": 56.18470275741526,
+        "w": 67.091745,
+        "h": 88.98184824152544,
+        "rot": 0
+      },
+      "source_dpi": 89.3,
+      "silk": {
+        "enabled": true,
+        "color": "#000000"
+      },
+      "silk_shapes": 207,
+      "offset_mm": [
+        0.0,
+        0.0
+      ],
+      "calibration": false,
+      "composite": "C:/Users/ague_/Desktop/programacion/Advent/Advent_day10/Kicad\\production\\color_top_composite.jpg",
+      "pixels": [
+        3019,
+        4627
+      ]
+    },
+    {
+      "name": "jlc_convert",
+      "ok": true,
+      "easyeda_version": "3.2.148",
+      "eda_version": "2.4(2026-05-08)",
+      "files": [
+        "Drill_NPTH_Through.DRL",
+        "Drill_PTH_Through.DRL",
+        "Gerber_BoardOutlineLayer.GKO",
+        "Gerber_BottomLayer.GBL",
+        "Gerber_BottomPasteMaskLayer.GBP",
+        "Gerber_BottomSilkscreenLayer.GBO",
+        "Gerber_BottomSolderMaskLayer.GBS",
+        "Gerber_TopLayer.GTL",
+        "Gerber_TopPasteMaskLayer.GTP",
+        "Gerber_TopSilkscreenLayer.GTO",
+        "Gerber_TopSolderMaskLayer.GTS"
+      ],
+      "dropped": [
+        "Advent_day10-NPTH-drl_map.gbr",
+        "Advent_day10-PTH-drl_map.gbr"
+      ]
+    },
+    {
+      "name": "silk_gerber_blanked",
+      "ok": true,
+      "side": "top",
+      "file": "Gerber_TopSilkscreenLayer.GTO"
+    },
+    {
+      "name": "outline_bounds",
+      "ok": true,
+      "bounds_mm": [
+        185.878257,
+        -136.5,
+        249.775127,
+        -38.554688
+      ],
+      "size_mm": [
+        63.8969,
+        97.9453
+      ]
+    },
+    {
+      "name": "board_vs_gerber",
+      "ok": true,
+      "delta_mm": 0.463,
+      "board_bounds_mm": [
+        185.415237,
+        -136.96302,
+        250.238147,
+        -38.091668
+      ]
+    },
+    {
+      "name": "image_top",
+      "ok": true,
+      "path": "C:/Users/ague_/Desktop/programacion/Advent/Advent_day10/Kicad\\production\\color_top_composite.jpg",
+      "format": "jpeg",
+      "pixels": [
+        3019,
+        4627
+      ],
+      "dpi": 1199.9,
+      "bytes": 1978988
+    },
+    {
+      "name": "mask_top",
+      "ok": true,
+      "openings": 199,
+      "mode": "exact"
+    },
+    {
+      "name": "svg_top",
+      "ok": true,
+      "bytes": 3010428,
+      "gerber_delta_mm": 0.0
+    },
+    {
+      "name": "encrypt_top",
+      "ok": true,
+      "bytes": 3010956,
+      "backend": "openssl"
+    },
+    {
+      "name": "color_files",
+      "ok": true,
+      "files": [
+        "Fabrication_ColorfulTopSilkscreen.FCTS",
+        "Fabrication_ColorfulBoardOutlineLayer.FCBO",
+        "Fabrication_ColorfulBoardOutlineMark.FCBM"
+      ]
+    },
+    {
+      "name": "zip",
+      "ok": true,
+      "path": "C:/Users/ague_/Desktop/programacion/Advent/Advent_day10/Kicad\\production\\Advent_day10.zip",
+      "files": [
+        "Drill_NPTH_Through.DRL",
+        "Drill_PTH_Through.DRL",
+        "Fabrication_ColorfulBoardOutlineLayer.FCBO",
+        "Fabrication_ColorfulBoardOutlineMark.FCBM",
+        "Fabrication_ColorfulTopSilkscreen.FCTS",
+        "Gerber_BoardOutlineLayer.GKO",
+        "Gerber_BottomLayer.GBL",
+        "Gerber_BottomPasteMaskLayer.GBP",
+        "Gerber_BottomSilkscreenLayer.GBO",
+        "Gerber_BottomSolderMaskLayer.GBS",
+        "Gerber_TopLayer.GTL",
+        "Gerber_TopPasteMaskLayer.GTP",
+        "Gerber_TopSilkscreenLayer.GTO",
+        "Gerber_TopSolderMaskLayer.GTS",
+        "PCB下单必读.txt"
+      ]
+    },
+    {
+      "name": "precheck",
+      "ok": true,
+      "checks": [
+        {
+          "code": "P_FILESET",
+          "ok": true,
+          "level": "error",
+          "message": "Couches Gerber présentes"
+        },
+        {
+          "code": "P_HEADER",
+          "ok": true,
+          "level": "error",
+          "message": "En-tête EasyEDA sur chaque Gerber"
+        },
+        {
+          "code": "P_VERSION",
+          "ok": true,
+          "level": "error",
+          "message": "Version EasyEDA >= 3.2.135"
+        },
+        {
+          "code": "P_FINGERPRINT",
+          "ok": true,
+          "level": "error",
+          "message": "Empreinte EasyEDA valide sur chaque Gerber"
+        },
+        {
+          "code": "P_COLOR_TOP",
+          "ok": true,
+          "level": "error",
+          "message": "Fabrication_ColorfulTopSilkscreen.FCTS présent (3010956 octets)"
+        },
+        {
+          "code": "P_FCBO",
+          "ok": true,
+          "level": "error",
+          "message": "Fabrication_ColorfulBoardOutlineLayer.FCBO présent"
+        },
+        {
+          "code": "P_FCBM",
+          "ok": true,
+          "level": "error",
+          "message": "Fabrication_ColorfulBoardOutlineMark.FCBM présent"
+        },
+        {
+          "code": "P_SILK_TOP",
+          "ok": true,
+          "level": "error",
+          "message": "Sérigraphie classique top vidée, avec empreinte"
+        },
+        {
+          "code": "P_ASPECT_TOP",
+          "ok": true,
+          "level": "error",
+          "message": "Image top aux proportions du contour"
+        },
+        {
+          "code": "P_ZIP_SIZE",
+          "ok": true,
+          "level": "warning",
+          "message": "ZIP de 3.0 Mo"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    {
+      "code": "W_IMAGE_LOW_DPI",
+      "message": "Image top imprimée à 89 DPI effectifs (< 150) : rendu flou probable."
+    },
+    {
+      "code": "I_SILK_GERBER_BLANKED",
+      "message": "Sérigraphie classique dessus vidée : elle est imprimée dans l'image couleur."
+    },
+    {
+      "code": "W_PREVIEW",
+      "message": "Pré-contrôle / aperçu impossible : [E_MASK_PARSE] Ouverture 'FreePoly0' illisible : expression de macro non supportée : \n0.202000"
+    }
+  ],
+  "duration_s": 13.468
+}

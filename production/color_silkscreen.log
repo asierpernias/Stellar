@@ -1,0 +1,30 @@
+2026-12-24 16:37:39,165 INFO step gerbers ok=True {}
+2026-12-24 16:37:41,164 INFO step compose_top ok=True {'image': 'C:\\Users\\ague_\\Downloads\\329016420756495d658c333da721c3a9.jpg', 'placement_mm': {'image': 'C:\\Users\\ague_\\Downloads\\329016420756495d658c333da721c3a9.jpg', 'cx': 31.55936644597459, 'cy': 56.18470275741526, 'w': 67.091745, 'h': 88.98184824152544, 'rot': 0}, 'source_dpi': 89.3, 'silk': {'enabled': True, 'color': '#000000'}, 'silk_shapes': 207, 'offset_mm': [0.0, 0.0], 'calibration': False, 'composite': 'C:/Users/ague_/Desktop/programacion/Advent/Advent_day10/Kicad\\production\\color_top_composite.jpg', 'pixels': [3019, 4627]}
+2026-12-24 16:37:41,165 WARNING W_IMAGE_LOW_DPI Image top imprimée à 89 DPI effectifs (< 150) : rendu flou probable.
+2026-12-24 16:37:41,181 INFO Advent_day10-B_Cu.gbl -> Gerber_BottomLayer.GBL
+2026-12-24 16:37:41,182 INFO Advent_day10-B_Mask.gbs -> Gerber_BottomSolderMaskLayer.GBS
+2026-12-24 16:37:41,184 INFO Advent_day10-B_Paste.gbp -> Gerber_BottomPasteMaskLayer.GBP
+2026-12-24 16:37:41,187 INFO Advent_day10-B_Silkscreen.gbo -> Gerber_BottomSilkscreenLayer.GBO
+2026-12-24 16:37:41,189 INFO Advent_day10-Edge_Cuts.gm1 -> Gerber_BoardOutlineLayer.GKO
+2026-12-24 16:37:41,207 INFO Advent_day10-F_Cu.gtl -> Gerber_TopLayer.GTL
+2026-12-24 16:37:41,209 INFO Advent_day10-F_Mask.gts -> Gerber_TopSolderMaskLayer.GTS
+2026-12-24 16:37:41,213 INFO Advent_day10-F_Paste.gtp -> Gerber_TopPasteMaskLayer.GTP
+2026-12-24 16:37:41,222 INFO Advent_day10-F_Silkscreen.gto -> Gerber_TopSilkscreenLayer.GTO
+2026-12-24 16:37:41,224 INFO Advent_day10-NPTH.drl -> Drill_NPTH_Through.DRL
+2026-12-24 16:37:41,225 INFO Advent_day10-PTH.drl -> Drill_PTH_Through.DRL
+2026-12-24 16:37:41,239 INFO fichiers non transmis : Advent_day10-NPTH-drl_map.gbr, Advent_day10-PTH-drl_map.gbr
+2026-12-24 16:37:41,240 INFO step jlc_convert ok=True {'easyeda_version': '3.2.148', 'eda_version': '2.4(2026-05-08)', 'dropped': ['Advent_day10-NPTH-drl_map.gbr', 'Advent_day10-PTH-drl_map.gbr']}
+2026-12-24 16:37:41,241 INFO step silk_gerber_blanked ok=True {'side': 'top', 'file': 'Gerber_TopSilkscreenLayer.GTO'}
+2026-12-24 16:37:41,241 WARNING I_SILK_GERBER_BLANKED Sérigraphie classique dessus vidée : elle est imprimée dans l'image couleur.
+2026-12-24 16:37:41,246 INFO step outline_bounds ok=True {'bounds_mm': [185.878257, -136.5, 249.775127, -38.554688], 'size_mm': [63.8969, 97.9453]}
+2026-12-24 16:37:41,246 INFO step board_vs_gerber ok=True {'delta_mm': 0.463, 'board_bounds_mm': [185.415237, -136.96302, 250.238147, -38.091668]}
+2026-12-24 16:37:41,327 INFO step image_top ok=True {'path': 'C:/Users/ague_/Desktop/programacion/Advent/Advent_day10/Kicad\\production\\color_top_composite.jpg', 'format': 'jpeg', 'pixels': [3019, 4627], 'dpi': 1199.9, 'bytes': 1978988}
+2026-12-24 16:37:41,560 INFO step mask_top ok=True {'openings': 199, 'mode': 'exact'}
+2026-12-24 16:37:41,565 INFO step svg_top ok=True {'bytes': 3010428, 'gerber_delta_mm': 0.0}
+2026-12-24 16:37:41,579 INFO step encrypt_top ok=True {'bytes': 3010956, 'backend': 'openssl'}
+2026-12-24 16:37:41,584 INFO step color_files ok=True {}
+2026-12-24 16:37:41,584 INFO fichiers couleur : Fabrication_ColorfulTopSilkscreen.FCTS, Fabrication_ColorfulBoardOutlineLayer.FCBO, Fabrication_ColorfulBoardOutlineMark.FCBM
+2026-12-24 16:37:47,373 INFO step zip ok=True {'path': 'C:/Users/ague_/Desktop/programacion/Advent/Advent_day10/Kicad\\production\\Advent_day10.zip'}
+2026-12-24 16:37:47,396 INFO step precheck ok=True {'checks': [{'code': 'P_FILESET', 'ok': True, 'level': 'error', 'message': 'Couches Gerber présentes'}, {'code': 'P_HEADER', 'ok': True, 'level': 'error', 'message': 'En-tête EasyEDA sur chaque Gerber'}, {'code': 'P_VERSION', 'ok': True, 'level': 'error', 'message': 'Version EasyEDA >= 3.2.135'}, {'code': 'P_FINGERPRINT', 'ok': True, 'level': 'error', 'message': 'Empreinte EasyEDA valide sur chaque Gerber'}, {'code': 'P_COLOR_TOP', 'ok': True, 'level': 'error', 'message': 'Fabrication_ColorfulTopSilkscreen.FCTS présent (3010956 octets)'}, {'code': 'P_FCBO', 'ok': True, 'level': 'error', 'message': 'Fabrication_ColorfulBoardOutlineLayer.FCBO présent'}, {'code': 'P_FCBM', 'ok': True, 'level': 'error', 'message': 'Fabrication_ColorfulBoardOutlineMark.FCBM présent'}, {'code': 'P_SILK_TOP', 'ok': True, 'level': 'error', 'message': 'Sérigraphie classique top vidée, avec empreinte'}, {'code': 'P_ASPECT_TOP', 'ok': True, 'level': 'error', 'message': 'Image top aux proportions du contour'}, {'code': 'P_ZIP_SIZE', 'ok': True, 'level': 'warning', 'message': 'ZIP de 3.0 Mo'}]}
+2026-12-24 16:37:52,188 WARNING W_PREVIEW Pré-contrôle / aperçu impossible : [E_MASK_PARSE] Ouverture 'FreePoly0' illisible : expression de macro non supportée : 
+0.202000

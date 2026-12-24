@@ -1,0 +1,25 @@
+{
+  "board_mm": [
+    63.8969,
+    97.9453
+  ],
+  "origin_mm": [
+    185.8783,
+    38.5547
+  ],
+  "frame": "mm, origine coin haut-gauche du contour, Y vers le bas ; dessous vu de dessous",
+  "top": {
+    "image": "C:\\Users\\ague_\\Downloads\\329016420756495d658c333da721c3a9.jpg",
+    "cx": 31.55936644597459,
+    "cy": 56.18470275741526,
+    "w": 67.091745,
+    "h": 88.98184824152544,
+    "rot": 0
+  },
+  "silk": {
+    "top": {
+      "enabled": true,
+      "color": "#000000"
+    }
+  }
+}
